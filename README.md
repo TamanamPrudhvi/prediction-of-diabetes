@@ -42,7 +42,8 @@ By using the statistical data about how certain aspects like BMI, Glucose level,
 
 
 
-# [Azure LiveDemo](https://diabetespredicition.azurewebsites.net/)
+# [Azure LiveDemo](predictionofdiabe.azurewebsites.net/)
+
 
 
 https://user-images.githubusercontent.com/93514601/212849311-c4cd0995-f9d9-4ae1-a866-06e02116e341.mp4
